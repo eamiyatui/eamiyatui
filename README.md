@@ -14,6 +14,10 @@ At frame 60, the traveler's heel touches the water. One [footfall event](https:/
 
 ## Merged pull requests
 
+**[Every Frame Is Code #6](https://github.com/kiselas/every-frame-is-code/pull/6)** · JavaScript
+
+Fixed FFmpeg video concatenation when temporary paths contain apostrophes. Added a regression check for the apostrophe path while preserving output for regular paths.
+
 **[GitHub Awesome Copilot #7145](https://github.com/github/awesome-copilot/pull/7145)** · Python
 
 Fixed false broken-link reports for Markdown paths like `Getting%20Started.md`. The audit now decodes local paths once and skips network shares before checking the filesystem.
